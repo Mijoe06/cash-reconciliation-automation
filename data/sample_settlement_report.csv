@@ -1,0 +1,7 @@
+transaction_id,settlement_date,amount,card_type
+T1001,2026-11-03,25.00,Debit
+T1002,2026-11-03,40.00,Credit
+T1004,2026-11-03,65.00,Credit
+T1005,2026-11-03,12.75,Debit
+T1006,2026-11-03,40.00,Credit
+T1007,2026-11-03,30.00,Credit
