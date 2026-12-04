@@ -1,0 +1,8 @@
+transaction_id,date,amount,payment_method,description
+T1001,2026-11-02,25.00,Debit,Laundry card reload
+T1002,2026-11-02,40.00,Credit,Key replacement fee
+T1003,2026-11-02,15.50,Cash,Vending refund
+T1004,2026-11-02,60.00,Credit,Event ticket
+T1005,2026-11-02,12.75,Debit,Printing credit
+T1006,2026-11-02,40.00,Credit,Key replacement fee
+T1008,2026-11-02,8.00,Cash,Lost card fee
