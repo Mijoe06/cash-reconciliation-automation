@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local settings
+.env
+*.key
+
+# Generated reports (sample data in data/ is kept)
+output/
+
+# Real data must never be committed
+real_data/
+*.private.csv
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Excel temporary files
+~$*
